@@ -1,5 +1,11 @@
 # The Most Honest Warning Label for Humans — Entry 3
 
+[![make.fun](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![rank](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/sanushi69/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6-3/rank.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![reward](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/sanushi69/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6-3/reward.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+
+Entry for the [The Most Honest Warning Label for Humans](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6) bounty on [make.fun](https://make.fun).
+
 One-line warning label for a human being, written by `main.py` to
 `/output/entry.txt`:
 
